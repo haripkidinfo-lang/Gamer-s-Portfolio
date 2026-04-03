@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "tmHEWO_Fh4DPFXQ8df--N"
+uri = "file://artifacts/enentee-portfolio/public/hero-bg.png"
+type = "image"
+title = "Neon gamer den interior"
+
+[[generated]]
+id = "cXKUowo1chZjTOZrI_cIf"
+uri = "file://artifacts/enentee-portfolio/public/project-dhurandhar.png"
+type = "image"
+title = "Dhurandhar game title card"
+
+[[generated]]
+id = "6pMx0Uzq6posIG339dlKv"
+uri = "file://artifacts/enentee-portfolio/public/detail-dhurandhar.png"
+type = "image"
+title = "Mumbai rooftop chase screenshot"
+
+[[generated]]
+id = "88kvwjwR-4lRbo99bfCRy"
+uri = "file://artifacts/enentee-portfolio/public/project-ramayana.png"
+type = "image"
+title = "Ramayana Game Project Card"
+
+[[generated]]
+id = "5k66VvTazywOqAaCgS9DQ"
+uri = "file://artifacts/enentee-portfolio/public/detail-ramayana.png"
+type = "image"
+title = "Ramayana Game Detail Hero"

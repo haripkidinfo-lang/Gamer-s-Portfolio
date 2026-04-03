@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Enentee Portfolio"
+version = "1.0.0"
+id = "artifacts/enentee-portfolio"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21652
+
+[services.development]
+run = "pnpm --filter @workspace/enentee-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/enentee-portfolio", "run", "build" ]
+publicDir = "artifacts/enentee-portfolio/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21652"
+BASE_PATH = "/"
